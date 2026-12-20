@@ -166,6 +166,7 @@ def footer(p, zoho=False):
     var d = e.data || {{}};
     if(d.type === 'rkdp-umow-height' && d.height > 200){{ f.style.height = d.height + 'px'; box.classList.add('fit'); }}
     if(d.type === 'rkdp-umow-top'){{ var r = box.getBoundingClientRect(); if(r.top < 70 || r.top > innerHeight*.6) window.scrollTo({{top: r.top + scrollY - 90, behavior: 'smooth'}}); }}
+    if(d.type === 'rkdp-umow-pay'){{ try{{ var u = new URL(String(d.url)); if(u.protocol === 'https:' && /(^|\.)(imoje\.pl|ing\.pl)$/.test(u.hostname)) location.href = u.href; }}catch(x){{}} }}
   }});
 }})();
 </script>'''
