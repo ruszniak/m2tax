@@ -54,4 +54,4 @@ Jeśli Ty też rozważasz skargę, pamiętaj, że:
 3. **Branża deweloperska ma swoją specyfikę podatkową.** Zaliczki, moment przychodu i koszty bezpośrednie to obszary, w których organy często się mylą.
 4. **Liczy się rzetelne odwołanie** i konsekwentne wykazywanie błędów organu, punkt po punkcie, z podstawą prawną.
 
-> Masz decyzję z urzędu skarbowego, z którą się nie zgadzasz? Zadzwoń albo umów bezpłatne 20 minut. Sprawdzimy, czy i jak warto się odwołać. Na odwołanie masz 14 dni od doręczenia decyzji.
+> Masz decyzję z urzędu skarbowego, z którą się nie zgadzasz? Zadzwoń albo umów bezpłatne 15 minut. Sprawdzimy, czy i jak warto się odwołać. Na odwołanie masz 14 dni od doręczenia decyzji.

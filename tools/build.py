@@ -108,7 +108,7 @@ def header(p, active):
     <button class="menu-btn" id="menu-btn" aria-expanded="false" aria-controls="nav">Menu</button>
     <nav class="nav" id="nav" aria-label="Główna nawigacja">
 {links}
-      <a class="btn btn-primary" href="{p}kontakt/#rezerwacja">Bezpłatne 20 minut</a>
+      <a class="btn btn-primary" href="{p}kontakt/#rezerwacja">Bezpłatne 15 minut</a>
     </nav>
   </div>
 </header>
@@ -177,7 +177,7 @@ def footer(p, zoho=False):
     <div class="f-brand">
       <div class="f-brandrow"><a href="{p or './'}" class="f-logo" aria-label="M2 TAX Doradcy Podatkowi — strona główna"><img src="{p}img/logo-light.png" alt="M2 TAX Doradcy Podatkowi" width="900" height="302" loading="lazy"></a><a class="kd-fl" href="https://kidp.pl/doradca/15009" target="_blank" rel="noopener" aria-label="Wpis na liście doradców podatkowych KIDP"><img src="{p}img/kidp-light.svg" alt="Krajowa Izba Doradców Podatkowych" width="308" height="240" loading="lazy"></a></div>
       <p>Kancelaria doradztwa podatkowego z Wrocławia. Obsługujemy klientów z Wrocławia i {len(TOWNS) - 1} okolicznych miejscowości. <a class="f-map" href="{p}#obszar">Zobacz mapę →</a></p>
-      <a class="btn btn-primary" href="{p}kontakt/#rezerwacja">Bezpłatne 20 minut</a>
+      <a class="btn btn-primary" href="{p}kontakt/#rezerwacja">Bezpłatne 15 minut</a>
     </div>
     <div>
       <h4>Strony</h4>
@@ -219,7 +219,7 @@ def footer(p, zoho=False):
 def page_hero(p, crumb, eyebrow, h1, lede, fx="network", cta=True):
     c = f'''
       <div class="hero-cta">
-        <a class="btn btn-primary" href="{p}kontakt/#rezerwacja">Umów bezpłatne 20 minut</a>
+        <a class="btn btn-primary" href="{p}kontakt/#rezerwacja">Umów bezpłatne 15 minut</a>
         <a class="btn btn-ghost" href="tel:{TEL1}">Zadzwoń: {TEL1_H}</a>
       </div>''' if cta else ""
     return f'''<section class="page-hero">
@@ -246,7 +246,7 @@ def cta_band(p, title, text):
     return f'''    <div class="cta-band">
       <div><h3>{title}</h3><p>{text}</p></div>
       <div class="hero-cta">
-        <a class="btn btn-primary" href="{p}kontakt/#rezerwacja">Umów bezpłatne 20 minut</a>
+        <a class="btn btn-primary" href="{p}kontakt/#rezerwacja">Umów bezpłatne 15 minut</a>
         <a class="btn btn-ghost" href="tel:{TEL1}">{TEL1_H}</a>
       </div>
     </div>
@@ -256,7 +256,7 @@ def cta_band(p, title, text):
 # ---------------------------------------------------------------- treści
 SOLUTIONS = [
     ("01", "Stała obsługa podatkowa", "Abonament doradztwa podatkowego z dwoma doradcami pod telefonem. Trzy pakiety: od 2 godzin miesięcznie, także we współpracy z Twoją księgową lub biurem rachunkowym.", "od 369 zł", "netto miesięcznie · 2 h doradztwa", "abonamenty/#stala-obsluga", True),
-    ("02", "Konsultacja indywidualna", "Jednorazowa rozmowa o konkretnej sprawie: sprzedaż nieruchomości, wypłata pieniędzy ze spółki, zmiana formy opodatkowania. Pierwsze 20 minut bez opłat.", "od 400 zł", "netto za godzinę", "abonamenty/#konsultacja", False),
+    ("02", "Konsultacja indywidualna", "Jednorazowa rozmowa o konkretnej sprawie: sprzedaż nieruchomości, wypłata pieniędzy ze spółki, zmiana formy opodatkowania. Pierwsze 15 minut bez opłat.", "od 400 zł", "netto za godzinę", "abonamenty/#konsultacja", False),
     ("03", "Postępowania i kontrole", "Prowadzimy sprawę jako pełnomocnik od pierwszego pisma: czynności sprawdzające, kontrole podatkowe i celno-skarbowe, postępowania podatkowe i odwołania.", "wycena indywidualna", "po zapoznaniu się z pismami", "abonamenty/#postepowania", False),
     ("04", "Sprawy przed WSA i NSA", "Skargi do wojewódzkiego sądu administracyjnego, skargi kasacyjne do NSA i udział w rozprawach. Doradca podatkowy może Cię reprezentować przed sądami administracyjnymi.", "wycena indywidualna", "po analizie decyzji", "abonamenty/#sady", False),
 ]
@@ -329,7 +329,7 @@ FAQ_HOME = [
     ("Czym różni się doradca podatkowy od księgowego?", "Księgowy prowadzi księgi. Doradca podatkowy może legalnie doradzać w sprawach podatkowych, wydawać opinie i reprezentować klienta przed urzędami skarbowymi, KAS i sądami administracyjnymi. Odpowiada za swoje porady i ma obowiązkowe ubezpieczenie OC."),
     ("Dlaczego Waszą sprawą zajmuje się dwóch doradców?", "Każda sprawa przechodzi przez ręce dwóch doradców podatkowych. Obaj znają Twoją sytuację, więc zawsze masz z kim porozmawiać, także w czasie urlopu czy rozprawy jednego z nas. Ważne pisma i opinie sprawdza drugi doradca."),
     ("Mam kontrolę z urzędu skarbowego. Co robić?", "Zachować spokój i zadzwonić do doradcy. Doradca podatkowy może reprezentować Cię przed US i KAS, w postępowaniu podatkowym, czynnościach sprawdzających i przed sądami administracyjnymi."),
-    ("Ile kosztują usługi doradcy podatkowego?", "Stała obsługa w abonamencie kosztuje od 369 zł netto miesięcznie, a konsultacja indywidualna od 400 zł netto za godzinę. Postępowania, kontrole i sprawy sądowe wyceniamy po zapoznaniu się z pismami. Pierwsze 20 minut rozmowy jest bezpłatne."),
+    ("Ile kosztują usługi doradcy podatkowego?", "Stała obsługa w abonamencie kosztuje od 369 zł netto miesięcznie, a konsultacja indywidualna od 400 zł netto za godzinę. Postępowania, kontrole i sprawy sądowe wyceniamy po zapoznaniu się z pismami. Pierwsze 15 minut rozmowy jest bezpłatne."),
     ("Czy obsługujecie klientów spoza Wrocławia?", "Tak. Na co dzień pracujemy z klientami z Wrocławia, Siechnic, Kobierzyc, Żórawiny, Środy Śląskiej, Trzebnicy, Oleśnicy, Oławy, Strzelina, Jelcza-Laskowic, Długołęki i Kątów Wrocławskich. Spotkania odbywają się w kancelarii przy ul. Zwycięskiej 3 lub ul. Artemskiej 11, u klienta w firmie albo online, a pełnomocnikiem możemy być przed każdym urzędem i sądem w Polsce."),
     ("Ile trwa uzyskanie interpretacji indywidualnej?", "Dyrektor KIS ma 3 miesiące od wpływu kompletnego wniosku. Opłata to 40 zł od każdego stanu faktycznego lub zdarzenia przyszłego. Brak interpretacji w terminie oznacza, że stanowisko wnioskodawcy uznaje się za prawidłowe."),
 ]
@@ -482,7 +482,7 @@ def branch_accordion(p):
         <div class="acc-ico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></div>
         <span class="acc-title" aria-hidden="true">Twoja branża?</span>
         <div class="acc-body">
-          <span class="acc-ref">bezpłatne 20 minut</span>
+          <span class="acc-ref">bezpłatne 15 minut</span>
           <h3 class="acc-h">Nie widzisz swojej branży?</h3>
           <p>Nie widzisz swojej branży? Zadzwoń albo umów rozmowę. Powiemy, czy i jak możemy pomóc.</p>
           <span class="btn btn-primary">Umów rozmowę →</span>
@@ -513,7 +513,7 @@ def mq_items():
 
 
 def mq_words(p):
-    words = ["interpretacje", "kontrole", "postępowania", "WSA · NSA", "abonament od 369 zł", "bezpłatne 20 minut"]
+    words = ["interpretacje", "kontrole", "postępowania", "WSA · NSA", "abonament od 369 zł", "bezpłatne 15 minut"]
     return "".join(f'<span class="mq-w">{w}</span>' for w in words * 2)
 
 
@@ -741,7 +741,7 @@ def spec_wheel(p):
 def build_home():
     p = ""
     h = head(p, "M2 TAX — Doradcy Podatkowi | Wrocław, Siechnice, Kobierzyce",
-             "Kancelaria doradztwa podatkowego M2 TAX we Wrocławiu. Stała obsługa podatkowa od 369 zł netto miesięcznie, konsultacje, kontrole i postępowania podatkowe, sprawy przed WSA i NSA. Dwóch doradców w każdej sprawie. Bezpłatne 20 minut.",
+             "Kancelaria doradztwa podatkowego M2 TAX we Wrocławiu. Stała obsługa podatkowa od 369 zł netto miesięcznie, konsultacje, kontrole i postępowania podatkowe, sprawy przed WSA i NSA. Dwóch doradców w każdej sprawie. Bezpłatne 15 minut.",
              "")
     body = header(p, "") + f'''<section class="hero hero2">
   <canvas class="fx3d" data-fx="network" aria-hidden="true"></canvas>
@@ -754,7 +754,7 @@ def build_home():
       </div>
       <h1 class="split">Twoje podatki, <em>nasza pasja.</em></h1>
       <div class="hero-cta">
-        <a class="btn btn-primary magnet" href="kontakt/#rezerwacja">Umów bezpłatne 20 minut <span aria-hidden="true">→</span></a>
+        <a class="btn btn-primary magnet" href="kontakt/#rezerwacja">Umów bezpłatne 15 minut <span aria-hidden="true">→</span></a>
         <a class="btn btn-ghost" href="abonamenty/">Abonamenty od 369 zł</a>
       </div>
     </div>
@@ -847,7 +847,7 @@ def build_abonamenty():
         <a class="btn {btn}" href="{p}kontakt/#rezerwacja">Wybieram ten pakiet</a>
       </article>''')
     svc = [
-        ("konsultacja", "02", "Konsultacja indywidualna", "Jednorazowa rozmowa o konkretnej sprawie, bez umowy na stałe. Dobra na początek współpracy albo dla osób, które nie prowadzą działalności, np. przy sprzedaży mieszkania czy działki.", "od 400 zł", "netto za godzinę · pierwsze 20 minut bezpłatnie",
+        ("konsultacja", "02", "Konsultacja indywidualna", "Jednorazowa rozmowa o konkretnej sprawie, bez umowy na stałe. Dobra na początek współpracy albo dla osób, które nie prowadzą działalności, np. przy sprzedaży mieszkania czy działki.", "od 400 zł", "netto za godzinę · pierwsze 15 minut bezpłatnie",
          ["Spotkanie w kancelarii, u Ciebie w firmie albo online", "Analiza dokumentów przed spotkaniem", "Konkretne wnioski i dalsze kroki na piśmie", "Wycena dalszej pracy, jeśli będzie potrzebna"]),
         ("postepowania", "03", "Prowadzenie postępowań i kontroli", "Działamy jako Twój pełnomocnik od pierwszego pisma. Prowadzimy korespondencję z urzędem, uczestniczymy w czynnościach i budujemy materiał dowodowy na wypadek sporu.", "wycena indywidualna", "po zapoznaniu się z pismami z urzędu",
          ["Czynności sprawdzające i odpowiedzi na wezwania", "Kontrole podatkowe w US i kontrole celno-skarbowe KAS", "Postępowania podatkowe, zastrzeżenia do protokołu", "Odwołania od decyzji i zażalenia na postanowienia", "Egzekucja administracyjna: zarzuty, raty, odroczenia"]),
@@ -909,12 +909,12 @@ def build_abonamenty():
     <div class="cta-band" style="display:block">
       <h3 id="flow-h" style="margin-bottom:20px">Jak zacząć współpracę</h3>
       <ol class="flow">
-        <li><b>Bezpłatne 20 minut</b><span>Opowiadasz o firmie albo sprawie, telefonicznie lub online.</span></li>
+        <li><b>Bezpłatne 15 minut</b><span>Opowiadasz o firmie albo sprawie, telefonicznie lub online.</span></li>
         <li><b>Propozycja</b><span>Wskazujemy rozwiązanie i podajemy cenę przed rozpoczęciem pracy.</span></li>
         <li><b>Umowa</b><span>Podpisujemy umowę i pełnomocnictwo, jeśli jest potrzebne.</span></li>
         <li><b>Dwóch doradców</b><span>Od tej chwili Twoją sprawę prowadzą dwie osoby, które ją znają.</span></li>
       </ol>
-      <div class="hero-cta" style="margin-top:24px"><a class="btn btn-primary" href="{p}kontakt/#rezerwacja">Umów bezpłatne 20 minut</a><a class="btn btn-ghost" href="tel:{TEL1}">{TEL1_H}</a></div>
+      <div class="hero-cta" style="margin-top:24px"><a class="btn btn-primary" href="{p}kontakt/#rezerwacja">Umów bezpłatne 15 minut</a><a class="btn btn-ghost" href="tel:{TEL1}">{TEL1_H}</a></div>
     </div>
   </div>
 </section>
@@ -976,7 +976,7 @@ def build_specjalizacje():
 
 <section class="section" aria-label="Umów spotkanie">
   <div class="wrap">
-{cta_band(p, "Masz sprawę z jednego z tych obszarów?", "Opowiedz nam o niej w ciągu bezpłatnych 20 minut. Powiemy, co da się zrobić i ile to będzie kosztować.")}  </div>
+{cta_band(p, "Masz sprawę z jednego z tych obszarów?", "Opowiedz nam o niej w ciągu bezpłatnych 15 minut. Powiemy, co da się zrobić i ile to będzie kosztować.")}  </div>
 </section>
 '''
     return h + body + footer(p)
@@ -1027,7 +1027,7 @@ def build_zespol():
 
 <section class="section" aria-label="Umów spotkanie">
   <div class="wrap">
-{cta_band(p, "Porozmawiaj z nami osobiście", "W kancelarii przy ul. Zwycięskiej 3 lub ul. Artemskiej 11 we Wrocławiu, u Ciebie w firmie albo online. Pierwsze 20 minut jest bezpłatne.")}  </div>
+{cta_band(p, "Porozmawiaj z nami osobiście", "W kancelarii przy ul. Zwycięskiej 3 lub ul. Artemskiej 11 we Wrocławiu, u Ciebie w firmie albo online. Pierwsze 15 minut jest bezpłatne.")}  </div>
 </section>
 '''
     return h + body + footer(p)
@@ -1045,7 +1045,7 @@ def build_kontakt():
       <p class="crumbs"><a href="{p}">Strona główna</a> / Kontakt</p>
       <h1 id="bk-h" style="font-size:clamp(30px,3.6vw,44px);font-weight:800;color:#fff">Umów spotkanie z doradcą podatkowym</h1>
       <p class="lede">Wybierz rodzaj spotkania i wolny termin. Potwierdzenie i przypomnienie dostaniesz e-mailem.</p>
-      <div class="bk-free"><b>20 min</b><span>pierwsza rozmowa<br>bez opłat</span></div>
+      <div class="bk-free"><b>15 min</b><span>pierwsza rozmowa<br>bez opłat</span></div>
       <ul class="bk-points">
         <li>Online albo w kancelarii przy ul. Zwycięskiej 3 lub ul. Artemskiej 11</li>
         <li>Możemy też spotkać się u Ciebie w firmie</li>
@@ -1236,7 +1236,7 @@ def build_biura():
 
 <section class="section" aria-label="Umów spotkanie">
   <div class="wrap">
-{cta_band(p, "Porozmawiajmy o współpracy z Twoim biurem", "W ciągu bezpłatnych 20 minut opowiesz nam o biurze i klientach, a my zaproponujemy zakres wsparcia i cenę.")}  </div>
+{cta_band(p, "Porozmawiajmy o współpracy z Twoim biurem", "W ciągu bezpłatnych 15 minut opowiesz nam o biurze i klientach, a my zaproponujemy zakres wsparcia i cenę.")}  </div>
 </section>
 '''
     return h + body + footer(p)
@@ -1356,8 +1356,8 @@ def build_post(x, posts):
 {x["html"]}
       {f'<figure class="post-embed"><iframe src="https://www.linkedin.com/embed/feed/update/{x["urn"]}?collapsed=1" height="{x["urn_h"]}" width="504" frameborder="0" allowfullscreen title="Wpis M2 TAX na LinkedIn" loading="lazy"></iframe><figcaption>Oryginalny wpis na LinkedIn</figcaption></figure>' if x["urn"] else ""}
       <div class="post-foot">
-        <p><b>Masz podobną sprawę?</b> Pierwsze 20 minut rozmowy z doradcą podatkowym jest bezpłatne.</p>
-        <a class="btn btn-primary" href="{p}kontakt/#rezerwacja">Umów bezpłatne 20 minut</a>
+        <p><b>Masz podobną sprawę?</b> Pierwsze 15 minut rozmowy z doradcą podatkowym jest bezpłatne.</p>
+        <a class="btn btn-primary" href="{p}kontakt/#rezerwacja">Umów bezpłatne 15 minut</a>
         {li}
       </div>
       <p class="fine">Artykuł ma charakter informacyjny i nie stanowi porady podatkowej w konkretnej sprawie. Stan prawny na dzień publikacji.</p>
