@@ -64,7 +64,7 @@ def head(p, title, desc, path, extra_ld=None):
         "@context": "https://schema.org", "@type": "AccountingService",
         "name": "M2 TAX Doradcy Podatkowi Otręba Ruszniak spółka partnerska",
         "url": SITE + "/", "telephone": [TEL1_H, TEL2_H], "email": MAIL,
-        "image": SITE + "/img/og-image.jpg", "priceRange": "od 369 zł",
+        "image": SITE + "/img/og-image.jpg", "priceRange": "od 419 zł",
         "address": {"@type": "PostalAddress", "streetAddress": "ul. Zwycięska 3", "postalCode": "53-033",
                     "addressLocality": "Wrocław", "addressCountry": "PL"},
         "areaServed": [{"@type": "City", "name": t} for t, _ in TOWNS],
@@ -255,7 +255,7 @@ def cta_band(p, title, text):
 
 # ---------------------------------------------------------------- treści
 SOLUTIONS = [
-    ("01", "Stała obsługa podatkowa", "Abonament doradztwa podatkowego z dwoma doradcami pod telefonem. Trzy pakiety: od 2 godzin miesięcznie, także we współpracy z Twoją księgową lub biurem rachunkowym.", "od 369 zł", "netto miesięcznie · 2 h doradztwa", "abonamenty/#stala-obsluga", True),
+    ("01", "Stała obsługa podatkowa", "Abonament doradztwa podatkowego z dwoma doradcami pod telefonem. Trzy pakiety: od 2 godzin miesięcznie, także we współpracy z Twoją księgową lub biurem rachunkowym.", "od 419 zł", "netto miesięcznie · 2 h doradztwa", "abonamenty/#stala-obsluga", True),
     ("02", "Konsultacja indywidualna", "Jednorazowa rozmowa o konkretnej sprawie: sprzedaż nieruchomości, wypłata pieniędzy ze spółki, zmiana formy opodatkowania. Pierwsze 15 minut bez opłat.", "od 400 zł", "netto za godzinę", "abonamenty/#konsultacja", False),
     ("03", "Postępowania i kontrole", "Prowadzimy sprawę jako pełnomocnik od pierwszego pisma: czynności sprawdzające, kontrole podatkowe i celno-skarbowe, postępowania podatkowe i odwołania.", "wycena indywidualna", "po zapoznaniu się z pismami", "abonamenty/#postepowania", False),
     ("04", "Sprawy przed WSA i NSA", "Skargi do wojewódzkiego sądu administracyjnego, skargi kasacyjne do NSA i udział w rozprawach. Doradca podatkowy może Cię reprezentować przed sądami administracyjnymi.", "wycena indywidualna", "po analizie decyzji", "abonamenty/#sady", False),
@@ -329,7 +329,7 @@ FAQ_HOME = [
     ("Czym różni się doradca podatkowy od księgowego?", "Księgowy prowadzi księgi. Doradca podatkowy może legalnie doradzać w sprawach podatkowych, wydawać opinie i reprezentować klienta przed urzędami skarbowymi, KAS i sądami administracyjnymi. Odpowiada za swoje porady i ma obowiązkowe ubezpieczenie OC."),
     ("Dlaczego Waszą sprawą zajmuje się dwóch doradców?", "Każda sprawa przechodzi przez ręce dwóch doradców podatkowych. Obaj znają Twoją sytuację, więc zawsze masz z kim porozmawiać, także w czasie urlopu czy rozprawy jednego z nas. Ważne pisma i opinie sprawdza drugi doradca."),
     ("Mam kontrolę z urzędu skarbowego. Co robić?", "Zachować spokój i zadzwonić do doradcy. Doradca podatkowy może reprezentować Cię przed US i KAS, w postępowaniu podatkowym, czynnościach sprawdzających i przed sądami administracyjnymi."),
-    ("Ile kosztują usługi doradcy podatkowego?", "Stała obsługa w abonamencie kosztuje od 369 zł netto miesięcznie, a konsultacja indywidualna od 400 zł netto za godzinę. Postępowania, kontrole i sprawy sądowe wyceniamy po zapoznaniu się z pismami. Pierwsze 15 minut rozmowy jest bezpłatne."),
+    ("Ile kosztują usługi doradcy podatkowego?", "Stała obsługa w abonamencie kosztuje od 419 zł netto miesięcznie, a konsultacja indywidualna od 400 zł netto za godzinę. Postępowania, kontrole i sprawy sądowe wyceniamy po zapoznaniu się z pismami. Pierwsze 15 minut rozmowy jest bezpłatne."),
     ("Czy obsługujecie klientów spoza Wrocławia?", "Tak. Na co dzień pracujemy z klientami z Wrocławia, Siechnic, Kobierzyc, Żórawiny, Środy Śląskiej, Trzebnicy, Oleśnicy, Oławy, Strzelina, Jelcza-Laskowic, Długołęki i Kątów Wrocławskich. Spotkania odbywają się w kancelarii przy ul. Zwycięskiej 3 lub ul. Artemskiej 11, u klienta w firmie albo online, a pełnomocnikiem możemy być przed każdym urzędem i sądem w Polsce."),
     ("Ile trwa uzyskanie interpretacji indywidualnej?", "Dyrektor KIS ma 3 miesiące od wpływu kompletnego wniosku. Opłata to 40 zł od każdego stanu faktycznego lub zdarzenia przyszłego. Brak interpretacji w terminie oznacza, że stanowisko wnioskodawcy uznaje się za prawidłowe."),
 ]
@@ -513,7 +513,7 @@ def mq_items():
 
 
 def mq_words(p):
-    words = ["interpretacje", "kontrole", "postępowania", "WSA · NSA", "abonament od 369 zł", "bezpłatne 15 minut"]
+    words = ["interpretacje", "kontrole", "postępowania", "WSA · NSA", "abonament od 419 zł", "bezpłatne 15 minut"]
     return "".join(f'<span class="mq-w">{w}</span>' for w in words * 2)
 
 
@@ -741,7 +741,7 @@ def spec_wheel(p):
 def build_home():
     p = ""
     h = head(p, "M2 TAX — Doradcy Podatkowi | Wrocław, Siechnice, Kobierzyce",
-             "Kancelaria doradztwa podatkowego M2 TAX we Wrocławiu. Stała obsługa podatkowa od 369 zł netto miesięcznie, konsultacje, kontrole i postępowania podatkowe, sprawy przed WSA i NSA. Dwóch doradców w każdej sprawie. Bezpłatne 15 minut.",
+             "Kancelaria doradztwa podatkowego M2 TAX we Wrocławiu. Stała obsługa podatkowa od 419 zł netto miesięcznie, konsultacje, kontrole i postępowania podatkowe, sprawy przed WSA i NSA. Dwóch doradców w każdej sprawie. Bezpłatne 15 minut.",
              "")
     body = header(p, "") + f'''<section class="hero hero2">
   <canvas class="fx3d" data-fx="network" aria-hidden="true"></canvas>
@@ -755,7 +755,7 @@ def build_home():
       <h1 class="split">Twoje podatki, <em>nasza pasja.</em></h1>
       <div class="hero-cta">
         <a class="btn btn-primary magnet" href="kontakt/#rezerwacja">Umów bezpłatne 15 minut <span aria-hidden="true">→</span></a>
-        <a class="btn btn-ghost" href="abonamenty/">Abonamenty od 369 zł</a>
+        <a class="btn btn-ghost" href="abonamenty/">Abonamenty od 419 zł</a>
       </div>
     </div>
     <figure class="hero-duo" data-parallax="-0.06">
@@ -825,10 +825,10 @@ def build_home():
 def build_abonamenty():
     p = "../"
     h = head(p, "Abonamenty i ceny — M2 TAX Doradcy Podatkowi | Wrocław",
-             "Abonament doradztwa podatkowego od 369 zł netto miesięcznie (2 godziny), pakiety 3 i 5 godzin, konsultacje od 400 zł netto za godzinę, prowadzenie kontroli i postępowań podatkowych, sprawy przed WSA i NSA. Dwóch doradców w każdej sprawie.",
+             "Abonament doradztwa podatkowego od 419 zł netto miesięcznie (2 godziny), pakiety 3 i 5 godzin, konsultacje od 400 zł netto za godzinę, prowadzenie kontroli i postępowań podatkowych, sprawy przed WSA i NSA. Dwóch doradców w każdej sprawie.",
              "abonamenty/")
     variants = [
-        ("Doradztwo podatkowe", "Dla przedsiębiorców i małych firm, które chcą mieć doradcę podatkowego pod telefonem.", "od 369 zł", "netto / mies.", False,
+        ("Doradztwo podatkowe", "Dla przedsiębiorców i małych firm, które chcą mieć doradcę podatkowego pod telefonem.", "od 419 zł", "netto / mies.", False,
          ["<b>2 godziny</b> doradztwa miesięcznie", "Pytania telefonicznie, mailowo i na wideo", "Odpowiedź w ciągu 2 dni roboczych", "Analiza umów i transakcji przed podpisaniem", "Przegląd pism z urzędu i plan działania", "Dwóch doradców znających Twoją firmę", "Dostęp do bazy wiedzy i wzorów dokumentów"]),
         ("Doradztwo podatkowe + Wsparcie Twojej księgowości", "Dla firm z własną księgową lub biurem rachunkowym. Twoja księgowa ma bezpośredni kontakt z doradcą podatkowym.", "od 590 zł", "netto / mies.", True,
          ["<b>3 godziny</b> doradztwa miesięcznie", "Twoja księgowa pisze i dzwoni do nas bezpośrednio", "Konsultowanie trudnych księgowań i rozliczeń VAT", "Przegląd kluczowych pozycji przed zeznaniem rocznym", "Odpowiedzi na wezwania w czynnościach sprawdzających", "Odpowiedź w ciągu 1 dnia roboczego", "Dostęp do bazy wiedzy i wzorów dokumentów"]),
@@ -870,7 +870,7 @@ def build_abonamenty():
     </div>''')
     body = header(p, "abonamenty/") + page_hero(
         p, "Abonamenty", "Abonamenty i ceny",
-        "Stała obsługa podatkowa <em>od 369 zł</em> miesięcznie",
+        "Stała obsługa podatkowa <em>od 419 zł</em> miesięcznie",
         "Cztery sposoby współpracy: abonament doradztwa podatkowego w trzech pakietach, konsultacja indywidualna, prowadzenie postępowań i kontroli oraz sprawy przed sądami administracyjnymi. W każdej sprawie pracuje dwóch doradców podatkowych.",
         fx="wave") + f'''
 <section class="section" id="przeglad" aria-labelledby="ov-h">
