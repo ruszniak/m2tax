@@ -35,7 +35,7 @@ SALESIQ_HOST = "https://salesiq.zohopublic.eu"
 BOOK_EMBED = "https://app.ruszniak.io/umow/?embed=1&bare=1&zrodlo=m2tax"  # własny system rezerwacji (aplikacja app.R), kolory M2 TAX
 BOOK_PUBLIC = "https://app.ruszniak.io/umow/?motyw=m2tax&zrodlo=m2tax"
 TOWNS = [
-    ("Wrocław", "kancelarie przy ul. Zwycięskiej 3 i ul. Artemskiej 11"),
+    ("Wrocław", "kancelaria przy ul. Beaty Artemskiej 11/44 (Jagodno)"),
     ("Siechnice", "gmina Siechnice"),
     ("Kobierzyce", "gmina Kobierzyce"),
     ("Żórawina", "gmina Żórawina"),
@@ -65,7 +65,7 @@ def head(p, title, desc, path, extra_ld=None):
         "name": "M2 TAX Doradcy Podatkowi Otręba Ruszniak spółka partnerska",
         "url": SITE + "/", "telephone": [TEL1_H, TEL2_H], "email": MAIL,
         "image": SITE + "/img/og-image.jpg", "priceRange": "od 419 zł",
-        "address": {"@type": "PostalAddress", "streetAddress": "ul. Zwycięska 3", "postalCode": "53-033",
+        "address": {"@type": "PostalAddress", "streetAddress": "ul. Beaty Artemskiej 11/44", "postalCode": "52-234",
                     "addressLocality": "Wrocław", "addressCountry": "PL"},
         "areaServed": [{"@type": "City", "name": t} for t, _ in TOWNS],
     }
@@ -193,14 +193,13 @@ def footer(p, zoho=False):
         <li><a href="tel:{TEL2}">{TEL2_H}</a></li>
         <li><a href="mailto:{MAIL}">{MAIL}</a></li>
         <li><a href="{wa_link()}" target="_blank" rel="noopener">Napisz na WhatsApp</a></li>
-        <li>ul. Zwycięska 3, 53-033 Wrocław</li>
         <li>ul. Beaty Artemskiej 11/44, 52-234 Wrocław</li>
       </ul>
     </div>
     <div>
       <h4>Dane rejestrowe</h4>
       <p>M2 TAX DORADCY PODATKOWI<br>OTRĘBA RUSZNIAK<br>spółka partnerska</p>
-      <p>ul. Zwycięska 3<br>53-033 Wrocław</p>
+      <p>ul. Beaty Artemskiej 11/44<br>52-234 Wrocław</p>
       <p>KRS: 0001238577<br>NIP: 8993058189<br>REGON: 54465563600000</p>
     </div>
     <div class="legal"><span>© 2026 M2 TAX. Wszelkie prawa zastrzeżone.</span><span><a href="{p}polityka-prywatnosci.html">Polityka prywatności</a> · <a href="{p}aml.html">Informacja AML</a></span><span>Wykonanie: <a href="https://ruszniak.io" target="_blank" rel="noopener">druslak</a> · <span class="ver" title="Data publikacji">wersja {SITE_VER} z {SITE_DATE}</span></span></div>
@@ -330,7 +329,7 @@ FAQ_HOME = [
     ("Dlaczego Waszą sprawą zajmuje się dwóch doradców?", "Każda sprawa przechodzi przez ręce dwóch doradców podatkowych. Obaj znają Twoją sytuację, więc zawsze masz z kim porozmawiać, także w czasie urlopu czy rozprawy jednego z nas. Ważne pisma i opinie sprawdza drugi doradca."),
     ("Mam kontrolę z urzędu skarbowego. Co robić?", "Zachować spokój i zadzwonić do doradcy. Doradca podatkowy może reprezentować Cię przed US i KAS, w postępowaniu podatkowym, czynnościach sprawdzających i przed sądami administracyjnymi."),
     ("Ile kosztują usługi doradcy podatkowego?", "Stała obsługa w abonamencie kosztuje od 419 zł netto miesięcznie, a konsultacja indywidualna od 400 zł netto za godzinę. Postępowania, kontrole i sprawy sądowe wyceniamy po zapoznaniu się z pismami. Pierwsze 15 minut rozmowy jest bezpłatne."),
-    ("Czy obsługujecie klientów spoza Wrocławia?", "Tak. Na co dzień pracujemy z klientami z Wrocławia, Siechnic, Kobierzyc, Żórawiny, Środy Śląskiej, Trzebnicy, Oleśnicy, Oławy, Strzelina, Jelcza-Laskowic, Długołęki i Kątów Wrocławskich. Spotkania odbywają się w kancelarii przy ul. Zwycięskiej 3 lub ul. Artemskiej 11, u klienta w firmie albo online, a pełnomocnikiem możemy być przed każdym urzędem i sądem w Polsce."),
+    ("Czy obsługujecie klientów spoza Wrocławia?", "Tak. Na co dzień pracujemy z klientami z Wrocławia, Siechnic, Kobierzyc, Żórawiny, Środy Śląskiej, Trzebnicy, Oleśnicy, Oławy, Strzelina, Jelcza-Laskowic, Długołęki i Kątów Wrocławskich. Spotkania odbywają się w kancelarii przy ul. Beaty Artemskiej 11/44 we Wrocławiu (Jagodno), u klienta w firmie albo online, a pełnomocnikiem możemy być przed każdym urzędem i sądem w Polsce."),
     ("Ile trwa uzyskanie interpretacji indywidualnej?", "Dyrektor KIS ma 3 miesiące od wpływu kompletnego wniosku. Opłata to 40 zł od każdego stanu faktycznego lub zdarzenia przyszłego. Brak interpretacji w terminie oznacza, że stanowisko wnioskodawcy uznaje się za prawidłowe."),
 ]
 
@@ -1027,7 +1026,7 @@ def build_zespol():
 
 <section class="section" aria-label="Umów spotkanie">
   <div class="wrap">
-{cta_band(p, "Porozmawiaj z nami osobiście", "W kancelarii przy ul. Zwycięskiej 3 lub ul. Artemskiej 11 we Wrocławiu, u Ciebie w firmie albo online. Pierwsze 15 minut jest bezpłatne.")}  </div>
+{cta_band(p, "Porozmawiaj z nami osobiście", "W kancelarii przy ul. Beaty Artemskiej 11/44 we Wrocławiu (Jagodno), u Ciebie w firmie albo online. Pierwsze 15 minut jest bezpłatne.")}  </div>
 </section>
 '''
     return h + body + footer(p)
@@ -1036,7 +1035,7 @@ def build_zespol():
 def build_kontakt():
     p = "../"
     h = head(p, "Kontakt i rezerwacja — M2 TAX Doradcy Podatkowi | Wrocław",
-             "Umów spotkanie z doradcą podatkowym online. M2 TAX, ul. Zwycięska 3, 53-033 Wrocław, tel. 883 643 565, 534 909 534, kancelaria@m2tax.pl. Obsługujemy Wrocław, Siechnice, Kobierzyce, Żórawinę, Środę Śląską, Trzebnicę, Oleśnicę, Oławę, Strzelin, Jelcz-Laskowice, Długołękę, Kąty Wrocławskie, Oborniki Śląskie, Brzeg i Kępno.",
+             "Umów spotkanie z doradcą podatkowym online. M2 TAX, ul. Beaty Artemskiej 11/44, 52-234 Wrocław, tel. 883 643 565, 534 909 534, kancelaria@m2tax.pl. Obsługujemy Wrocław, Siechnice, Kobierzyce, Żórawinę, Środę Śląską, Trzebnicę, Oleśnicę, Oławę, Strzelin, Jelcz-Laskowice, Długołękę, Kąty Wrocławskie, Oborniki Śląskie, Brzeg i Kępno.",
              "kontakt/")
     body = header(p, "kontakt/") + f'''<section class="section bk-section" id="rezerwacja" aria-labelledby="bk-h">
   <canvas class="fx3d" data-fx="wave" aria-hidden="true"></canvas>
@@ -1047,7 +1046,7 @@ def build_kontakt():
       <p class="lede">Wybierz rodzaj spotkania i wolny termin. Potwierdzenie i przypomnienie dostaniesz e-mailem.</p>
       <div class="bk-free"><b>15 min</b><span>pierwsza rozmowa<br>bez opłat</span></div>
       <ul class="bk-points">
-        <li>Online albo w kancelarii przy ul. Zwycięskiej 3 lub ul. Artemskiej 11</li>
+        <li>Online albo w kancelarii przy ul. Beaty Artemskiej 11/44 (Jagodno)</li>
         <li>Możemy też spotkać się u Ciebie w firmie</li>
         <li>Rozmawiasz bezpośrednio z doradcą podatkowym</li>
       </ul>
@@ -1075,7 +1074,7 @@ def build_kontakt():
       <div class="contact-col">
         <div class="cinfo">
           <div class="cicon">{PIN}</div>
-          <div><h4>Adresy kancelarii</h4><p>ul. Zwycięska 3<br>53-033 Wrocław</p><p style="margin-top:10px">ul. Beaty Artemskiej 11/44<br>52-234 Wrocław (Jagodno)</p><p style="margin-top:10px">Na życzenie przyjeżdżamy do klienta.</p></div>
+          <div><h4>Adres kancelarii</h4><p>ul. Beaty Artemskiej 11/44<br>52-234 Wrocław (Jagodno)</p><p style="margin-top:10px">Na życzenie przyjeżdżamy do klienta.</p></div>
         </div>
         <div class="cinfo">
           <div class="cicon">{PHONE}</div>
